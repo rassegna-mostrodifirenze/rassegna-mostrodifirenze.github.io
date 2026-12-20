@@ -1,0 +1,3 @@
+# Sito in costruzione: per ora chiediamo ai motori di ricerca di non indicizzarlo.
+User-agent: *
+Disallow: /
