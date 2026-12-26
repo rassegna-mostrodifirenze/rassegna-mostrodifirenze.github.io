@@ -1,0 +1,24 @@
+{
+  "settimane": [
+    {
+      "id": "2026-12-26",
+      "dal": "2026-12-20",
+      "al": "2026-12-26",
+      "articoli": [
+        {
+          "titolo": "Mostro di Firenze, la solitudine di Pacciani e l'ombra della procura",
+          "testata": "Radio Caffè Criminale",
+          "autore": "redazione",
+          "data": "2026-12-20",
+          "url": "https://www.radiocaffecriminale.it/2026/12/20/pacciani-moglie-angiolina-manni-procura/",
+          "archivio": "https://web.archive.org/web/https://www.radiocaffecriminale.it/2026/12/20/pacciani-moglie-angiolina-manni-procura/",
+          "riassunto": "Secondo l'articolo, Pietro Pacciani avrebbe vissuto una solitudine dopo la scarcerazione, lamentando il rapido allontanamento della moglie Angiolina. L'autore ipotizza che tale allontanamento sarebbe stato orchestrato dagli investigatori per indurlo a compiere passi falsi, sollevando interrogativi sulla gestione del caso e sulle prove giudiziarie.",
+          "tema": "Indagini",
+          "tipo": "articolo"
+        }
+      ],
+      "pubblicata": "2026-12-26T12:34:33+01:00"
+    }
+  ],
+  "aggiornato": "2026-12-26T12:34:33+01:00"
+}
